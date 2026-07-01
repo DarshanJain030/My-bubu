@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For My Girlfriend ❤️</title>
+<style>
+*{box-sizing:border-box;font-family:Arial,sans-serif}body{margin:0;display:flex;justify-content:center;align-items:center;height:100vh;overflow:hidden;background:linear-gradient(-45deg,#ff5f9e,#ff8fc1,#ffb6d9,#ffd9ec);background-size:400% 400%;animation:bg 10s ease infinite}
+@keyframes bg{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}
+.card{background:rgba(255,255,255,.18);backdrop-filter:blur(10px);padding:30px;border-radius:20px;color:#fff;text-align:center;width:90%;max-width:420px}
+.hidden{display:none}button{padding:12px 22px;margin:10px;border:none;border-radius:30px;font-size:18px;cursor:pointer}.yes{background:#fff;color:#ff2f7d}.no{background:#ff2f7d;color:#fff;position:absolute}
+.final{position:fixed;inset:0;background:url('her.jpg') center/cover no-repeat}.overlay{position:absolute;inset:0;background:rgba(0,0,0,.45)}.box{position:relative;z-index:1;display:flex;justify-content:center;align-items:center;height:100%}.msg{background:rgba(255,255,255,.2);backdrop-filter:blur(8px);padding:30px;border-radius:20px;color:#fff;text-align:center;max-width:420px}
+</style></head><body>
+<div id=p1 class=card><h2>Are you my girlfriend? ❤️</h2><button class=yes onclick="go('p2')">Yes</button><button id=n1 class=no>No</button></div>
+<div id=p2 class="card hidden"><h2>Yess! I knew you're my girlfriend ❤️<br>Are you still mad at me?</h2><button class=yes onclick="go('p3')">Yes</button><button id=n2 class=no>No</button></div>
+<div id=p3 class="card hidden"><h2>I Love You ❤️</h2><button class=yes onclick="go('p4')">I loovveeeee youuuuu too ❤️</button><button class=yes onclick="go('p4')">I hate you 😒</button></div>
+<div id=p4 class="final hidden"><div class=overlay></div><div class=box><div class=msg><h1>I Tricked You 😂</h1><p><b>"I hate you"</b> means<br><br><b>I LOVE YOU INFINITELY ❤️♾️</b><br><br>You're stuck loving me forever 😘</p></div></div></div>
+<script>
+function go(id){['p1','p2','p3'].forEach(x=>document.getElementById(x).classList.add('hidden'));document.getElementById(id).classList.remove('hidden')}
+function move(b){b.style.left=Math.random()*(innerWidth-120)+'px';b.style.top=Math.random()*(innerHeight-60)+'px'}
+['n1','n2'].forEach(id=>{let b=document.getElementById(id);['mouseover','touchstart','click'].forEach(e=>b.addEventListener(e,f=>{f.preventDefault();move(b)}))});
+</script></body></html>
