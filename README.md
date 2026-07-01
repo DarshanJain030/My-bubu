@@ -1,2 +1,2 @@
 # My-bubu
-index.html
+index(1).html
